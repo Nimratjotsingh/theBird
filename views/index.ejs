@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>theBird</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(
+        -45deg,
+        #0f2027,
+        #203a43,
+        #2c5364,
+        #1e90ff,
+        #00bfff
+      );
+      background-size: 400% 400%;
+      animation: gradientFlow 12s ease infinite;
+      color: white;
+      overflow: hidden;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+   
+    .navbar {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      margin-left: 20px;
+      padding: 8px 18px;
+      border-radius: 25px;
+      border: 1px solid rgba(255,255,255,0.4);
+      transition: all 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      background: white;
+      color: #1e90ff;
+    }
+
+    
+    .center {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      padding: 50px;
+      border-radius: 25px;
+      max-width: 700px;
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .card h1 span {
+      color: #a8ddff;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #e8f6ff;
+      margin-bottom: 35px;
+    }
+
+    .cta {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .cta a {
+      text-decoration: none;
+      padding: 14px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .cta .get-started {
+      background: white;
+      color: #1e90ff;
+    }
+
+    .cta .get-started:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .cta .learn-more {
+      border: 1px solid white;
+      color: white;
+    }
+
+    .cta .learn-more:hover {
+      background: white;
+      color: #1e90ff;
+    }
+
+    
+    @media (max-width: 600px) {
+        .card{
+            height: 85vh;
+        }
+      .card h1 {
+        font-size: 2.2rem;
+      }
+      .navbar {
+        padding: 15px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+ 
+  <div class="navbar">
+    <div class="logo">theBird</div>
+    <div class="nav-links">
+      <a href="/login">Login</a>
+      <a href="/signup">Sign Up</a>
+    </div>
+  </div>
+
+  
+  <div class="center">
+    <div class="card">
+      <h1>Welcome to <span>theBird</span></h1>
+      <p>
+        theBird is a next-generation social media platform where voices matter,
+        stories connect, and moments take flight.
+        Share your thoughts, explore trending stories, connect with friends,
+        and express yourself freely — all in one beautiful place.
+      </p>
+
+      <div class="cta">
+        <a href="/signup" class="get-started">Get Started</a>
+        <a href="/about" class="learn-more">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

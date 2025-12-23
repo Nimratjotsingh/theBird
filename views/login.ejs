@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | theBird</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(
+        -45deg,
+        #0f2027,
+        #203a43,
+        #2c5364,
+        #1e90ff,
+        #00bfff
+      );
+      background-size: 400% 400%;
+      animation: gradientFlow 12s ease infinite;
+      color: white;
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Navbar */
+    .navbar {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      margin-left: 20px;
+      padding: 8px 18px;
+      border-radius: 25px;
+      border: 1px solid rgba(255,255,255,0.4);
+      transition: all 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      background: white;
+      color: #1e90ff;
+    }
+
+    
+    .center {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 100px 20px 40px;
+    }
+
+    .login-card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(14px);
+      padding: 45px;
+      border-radius: 25px;
+      width: 100%;
+      max-width: 420px;
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .login-card h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .login-card p {
+      text-align: center;
+      font-size: 0.95rem;
+      color: #e0f2ff;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      font-size: 0.85rem;
+      color: #cfeeff;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: none;
+      outline: none;
+      margin-top: 6px;
+      background: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+    }
+
+    .login-btn {
+      width: 100%;
+      margin-top: 10px;
+      padding: 14px;
+      border-radius: 30px;
+      border: none;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: white;
+      color: #1e90ff;
+      transition: all 0.3s ease;
+    }
+
+    .login-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.85rem;
+    }
+
+    .footer-text a {
+      color: #a8ddff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-text a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 480px) {
+      .login-card {
+        padding: 35px 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  
+  <div class="navbar">
+    <div class="logo">theBird</div>
+    <div class="nav-links">
+      <a href="/signup">Sign Up</a>
+    </div>
+  </div>
+
+  
+  <div class="center">
+    <div class="login-card">
+      <h2>Welcome Back</h2>
+      <p>Log in to continue your journey on theBird 🐦</p>
+
+      <form action="/login" method="POST">
+        <div class="form-group">
+          <label>Email or Username</label>
+          <input type="text" name="username" placeholder="@username" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" name="password" placeholder="••••••••" required>
+        </div>
+
+        <button class="login-btn" type="submit">Login</button>
+      </form>
+
+      <div class="footer-text">
+        Don’t have an account?
+        <a href="/signup">Create one</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

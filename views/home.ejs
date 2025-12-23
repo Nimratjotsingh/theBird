@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | theBird</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f4f8fb;
+      color: #333;
+    }
+
+    
+    .navbar {
+      position: sticky;
+      top: 0;
+      background: linear-gradient(90deg, #1e90ff, #00bfff);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    
+    .container {
+      display: grid;
+      grid-template-columns: 250px 1fr 300px;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    
+    .sidebar {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      margin-bottom: 15px;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 10px 0;
+      text-decoration: none;
+      color: #1e90ff;
+      font-weight: 500;
+    }
+
+    
+    .feed {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .post {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .post-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #1e90ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+    }
+
+    .post-content {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .post-actions {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #666;
+      cursor: pointer;
+    }
+
+    /* Right Sidebar */
+    .rightbar {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      height: fit-content;
+    }
+
+    .rightbar h3 {
+      margin-bottom: 15px;
+    }
+
+    .suggestion {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+    }
+
+    .follow {
+      color: #1e90ff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    
+    @media (max-width: 1000px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      .sidebar, .rightbar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  
+  <div class="navbar">
+    <div class="logo">theBird</div>
+    <div class="nav-links">
+      <a href="/profile">Profile</a>
+      <a href="/logout">Logout</a>
+    </div>
+  </div>
+
+  
+  <div class="container">
+
+    
+    <div class="sidebar">
+      <h3>Menu</h3>
+      <a href="#">🏠 Home</a>
+      <a href="#">🔥 Trending</a>
+      <a href="#">💬 Messages</a>
+      <a href="#">👤 Profile</a>
+    </div>
+
+    
+    <div class="feed">
+
+      <div class="post">
+        <div class="post-header">
+          <div class="avatar">A</div>
+          <strong>alex_dev</strong>
+        </div>
+        <div class="post-content">
+          Just joined theBird 🐦  
+          Loving the clean UI already!
+        </div>
+        <div class="post-actions">
+          <span>❤️ Like</span>
+          <span>💬 Comment</span>
+          <span>🔁 Share</span>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-header">
+          <div class="avatar">S</div>
+          <strong>sarah.codes</strong>
+        </div>
+        <div class="post-content">
+          Building my first Node + PostgreSQL app 🚀  
+          Any tips?
+        </div>
+        <div class="post-actions">
+          <span>❤️ Like</span>
+          <span>💬 Comment</span>
+          <span>🔁 Share</span>
+        </div>
+      </div>
+
+    </div>
+
+    
+    <div class="rightbar">
+      <h3>Who to follow</h3>
+
+      <div class="suggestion">
+        <span>@john_ui</span>
+        <span class="follow">Follow</span>
+      </div>
+
+      <div class="suggestion">
+        <span>@dev_world</span>
+        <span class="follow">Follow</span>
+      </div>
+
+      <div class="suggestion">
+        <span>@code_daily</span>
+        <span class="follow">Follow</span>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
